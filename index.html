@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Open+Sans:wght@400;600&display=swap"
+    rel="stylesheet">
+
+  <title>Rumah Kopi Tanjung Batu | Legendaris Sejak 2003</title>
+</head>
+
+<body class="bg-[#FDF5E6] text-rk-text font-serif antialiased">
+  <div id="app">
+
+    <!-- Navbar -->
+    <nav class="bg-[#FDF5E6] border-b border-[#D7CCC8]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+          <div class="flex items-center">
+            <span class="font-serif text-2xl font-bold text-rk-brown tracking-wide">Rumah Kopi Tj. Batu</span>
+          </div>
+          <!-- Desktop Menu -->
+          <div class="hidden md:flex space-x-8">
+            <a href="#home"
+              class="text-sm font-bold text-rk-brown hover:text-rk-accent uppercase tracking-widest">Beranda</a>
+            <a href="#about"
+              class="text-sm font-bold text-rk-brown hover:text-rk-accent uppercase tracking-widest">Tentang Kami</a>
+            <a href="#menu"
+              class="text-sm font-bold text-rk-brown hover:text-rk-accent uppercase tracking-widest">Menu</a>
+            <a href="#visit"
+              class="text-sm font-bold text-rk-brown hover:text-rk-accent uppercase tracking-widest">Lokasi</a>
+          </div>
+          <!-- Mobile menu button -->
+          <div class="md:hidden flex items-center">
+            <button id="mobile-menu-btn" class="outline-none mobile-menu-button">
+              <!-- Menu Icon -->
+              <svg id="icon-menu" class="w-6 h-6 text-rk-brown hover:text-rk-accent" fill="none" stroke-linecap="round"
+                stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" stroke="currentColor">
+                <path d="M4 6h16M4 12h16M4 18h16"></path>
+              </svg>
+              <!-- Close Icon -->
+              <svg id="icon-close" class="hidden w-6 h-6 text-rk-brown hover:text-rk-accent" fill="none"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path d="M6 18L18 6M6 6l12 12"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden md:hidden bg-[#FDF5E6] border-t border-[#D7CCC8]">
+        <ul class="px-2 pt-2 pb-4 space-y-1 sm:px-3 text-center">
+          <li><a href="#home"
+              class="block px-3 py-2 rounded-md text-base font-medium text-rk-brown hover:text-rk-accent hover:bg-[#EFEBE9]">Beranda</a>
+          </li>
+          <li><a href="#about"
+              class="block px-3 py-2 rounded-md text-base font-medium text-rk-brown hover:text-rk-accent hover:bg-[#EFEBE9]">Tentang
+              Kami</a></li>
+          <li><a href="#menu"
+              class="block px-3 py-2 rounded-md text-base font-medium text-rk-brown hover:text-rk-accent hover:bg-[#EFEBE9]">Menu</a>
+          </li>
+          <li><a href="#visit"
+              class="block px-3 py-2 rounded-md text-base font-medium text-rk-brown hover:text-rk-accent hover:bg-[#EFEBE9]">Lokasi</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative py-32 bg-cover bg-center"
+      style="background-image: url('https://images.unsplash.com/photo-1525610553991-2bede1a236e2?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');">
+      <div class="absolute inset-0 bg-rk-brown opacity-80 z-0"></div>
+      <div class="relative z-10 text-center max-w-4xl mx-auto px-4">
+        <span class="block text-rk-sepia tracking-[0.2em] uppercase text-sm mb-4">Established 2003</span>
+        <h1 class="text-5xl md:text-6xl font-bold text-white mb-6 leading-tight">
+          Cita Rasa Torang Punya <br> <span class="text-[#FFCCBC]">Kopi Asli Manado</span>
+        </h1>
+        <p class="text-xl text-[#EFEBE9] mb-10 font-sans font-light">
+          Nikmati suasana kekeluargaan yang hangat dan kopi tradisional yang autentik. Tempat terbaik untuk memulai hari
+          Anda.
+        </p>
+        <a href="#menu"
+          class="inline-block px-10 py-4 bg-rk-sepia text-rk-brown font-bold uppercase tracking-widest hover:bg-white transition-colors shadow-lg">
+          Lihat Menu
+        </a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-[#EFEBE9]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl font-bold text-rk-brown mb-4">Selamat Datang di Rumah Kopi</h2>
+          <div class="w-24 h-1 bg-rk-accent mx-auto"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+          <div class="order-2 md:order-1 font-sans text-lg text-gray-700 leading-relaxed">
+            <p class="mb-6">
+              **Rumah Kopi Tanjung Batu** adalah kedai kopi legendaris di Manado yang berdiri sejak tahun 2003. Kami
+              mempertahankan tradisi menyeduh kopi dengan cara tradisional untuk menghasilkan rasa yang *strong* dan
+              *creamy*.
+            </p>
+            <p class="mb-6">
+              Lebih dari sekadar kedai kopi, kami adalah tempat bersua, bercerita, dan "bakudapa" bagi warga Manado.
+              Suasana *vintage* dan *homey* akan membuat Anda merasa seperti di rumah sendiri.
+            </p>
+            <blockquote class="italic text-rk-accent border-l-4 border-rk-accent pl-4 font-serif text-xl">
+              "Tempat terbaik untuk sarapan pagi dan merasakan denyut nadi kehidupan warga lokal Manado."
+            </blockquote>
+          </div>
+          <div class="order-1 md:order-2">
+            <img
+              src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+              alt="Old Coffee Shop"
+              class="rounded-lg shadow-2xl sepia-filter hover:filter-none transition-all duration-500">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-24 bg-[#FDF5E6]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl font-bold text-rk-brown mb-4">Menu Favorit</h2>
+          <p class="font-sans text-gray-600">Resep turun temurun yang selalu dinanti.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+          <!-- Drinks -->
+          <div class="bg-white p-8 shadow-md border-t-4 border-rk-brown">
+            <h3
+              class="text-2xl font-bold text-rk-brown mb-6 text-center underline decoration-rk-accent decoration-2 underline-offset-4">
+              Minuman Tradisional</h3>
+            <ul class="space-y-4 font-sans text-gray-800">
+              <li class="flex justify-between items-center border-b border-dashed border-gray-300 pb-2">
+                <span class="font-semibold">Kopi Susu Panas</span>
+                <span class="text-rk-accent font-bold text-sm">Best Seller</span>
+              </li>
+              <li class="flex justify-between items-center border-b border-dashed border-gray-300 pb-2">
+                <span class="font-semibold">Es Kopi Susu</span>
+                <span class="text-gray-500 text-sm">Strong & Creamy</span>
+              </li>
+              <li class="flex justify-between items-center border-b border-dashed border-gray-300 pb-2">
+                <span class="font-semibold">Es Kopsu Oat Milk</span>
+                <span class="text-gray-500 text-sm">Modern Twist</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Food -->
+          <div class="bg-white p-8 shadow-md border-t-4 border-rk-brown">
+            <h3
+              class="text-2xl font-bold text-rk-brown mb-6 text-center underline decoration-rk-accent decoration-2 underline-offset-4">
+              Makanan & Jajanan</h3>
+            <ul class="space-y-4 font-sans text-gray-800">
+              <li class="flex justify-between items-center border-b border-dashed border-gray-300 pb-2">
+                <span class="font-semibold">Roti Bakar Srikaya</span>
+                <span class="text-rk-accent font-bold text-sm">Wajib Coba</span>
+              </li>
+              <li class="flex justify-between items-center border-b border-dashed border-gray-300 pb-2">
+                <span class="font-semibold">Nasi Cakalang + Telur Crispy</span>
+                <span class="text-gray-500 text-sm">Kenyang & Puas</span>
+              </li>
+              <li class="flex justify-between items-center border-b border-dashed border-gray-300 pb-2">
+                <span class="font-semibold">Biapong, Lalampa, Panada</span>
+                <span class="text-gray-500 text-sm">Jajanan Pasar</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="visit" class="py-24 bg-rk-brown text-[#EFEBE9]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-4xl font-bold mb-8">Kunjungi Kami</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12 font-sans">
+          <div class="p-4 border border-[#8D6E63] rounded-lg">
+            <h4 class="font-bold text-[#FFCCBC] uppercase tracking-widest mb-2">Alamat</h4>
+            <p>Jl. Sam Ratulangi No. 39,<br>Tj. Batu, Kec. Wanea, Manado.</p>
+          </div>
+          <div class="p-4 border border-[#8D6E63] rounded-lg">
+            <h4 class="font-bold text-[#FFCCBC] uppercase tracking-widest mb-2">Jam Buka</h4>
+            <p>Senin – Sabtu: 06.00 – 18.00<br>Minggu: Tutup</p>
+          </div>
+          <div class="p-4 border border-[#8D6E63] rounded-lg">
+            <h4 class="font-bold text-[#FFCCBC] uppercase tracking-widest mb-2">Kontak</h4>
+            <p>Datang langsung dan rasakan kehangatannya.</p>
+          </div>
+        </div>
+        <div class="w-full max-w-4xl mx-auto h-64 bg-gray-300 rounded-lg overflow-hidden">
+          <!-- Placeholder Map -->
+          <iframe
+            src="https://maps.google.com/maps?q=Rumah%20Kopi%20Tanjung%20Batu%20Manado&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#3E2723] text-[#D7CCC8] py-8 border-t border-[#5D4037]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm font-sans">
+        <p>&copy; 2024 Rumah Kopi Tanjung Batu. Melestarikan Tradisi.</p>
+      </div>
+    </footer>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
